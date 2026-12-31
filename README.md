@@ -1,1 +1,1 @@
-# InfraSight-
+# InfraSight
